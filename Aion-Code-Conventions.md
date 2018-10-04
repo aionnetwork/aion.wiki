@@ -13,4 +13,11 @@ New files must have a license as described on the [license page](https://github.
 Pull requests must be made to the `master-pre-merge` branch. 
 
 Before you make a pull request please `rebase` your changes on that branch (or less preferable, use `merge` if rebase is difficult) and **make sure all the existing test pass**.
- 
+
+## Build system
+
+Gradle is used for build scripts and dependency management.  
+
+The root Gradle project is defined by the top-level `build.gradle` (in root of aion project directory) file.  Each Aion module (i.e. the directories beginning with 'mod', modFastVM in submodule [aion_fastvm](https://github.com/aionnetwork/aion_fastvm), and submodule [aion_api](https://github.com/aionnetwork/aion_api)) acts as a subproject.  The exception is aion_api, which can work as a standalone project or as a subproject of aion.  
+
+The root `build.gradle` defines build logic used by all the subprojects.  Dependencies for modules (on other subprojects, files, or third-party libraries) should be defined within the subproject.
