@@ -18,6 +18,6 @@ Before you make a pull request please `rebase` your changes on that branch (or l
 
 Gradle is used for build scripts and dependency management.  
 
-The root Gradle project is defined by the top-level `build.gradle` (in root of aion project directory) file.  Each Aion module (i.e. the directories beginning with 'mod', modFastVM in submodule [aion_fastvm](https://github.com/aionnetwork/aion_fastvm), and submodule [aion_api](https://github.com/aionnetwork/aion_api)) acts as a subproject.  The exception is aion_api, which can work as a standalone project or as a subproject of aion.  
+The root Gradle project is defined by the top-level `build.gradle` (in root of aion project directory) file.  Each Aion module (i.e. the directories beginning with 'mod', modFastVM in submodule [aion_fastvm](https://github.com/aionnetwork/aion_fastvm), and submodule [aion_api](https://github.com/aionnetwork/aion_api)) acts as a subproject.  aion_api is also set up in a way such that it can act as a subproject (if used within the aion project) or as a standalone root project.
 
 The root `build.gradle` defines build logic used by all the subprojects.  Dependencies for modules (on other subprojects, files, or third-party libraries) should be defined within the subproject.
