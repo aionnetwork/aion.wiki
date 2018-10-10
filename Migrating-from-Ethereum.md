@@ -14,5 +14,5 @@ The following table shows a list of differences between Aion and Ethereum that s
 | inline assembly | supported | not supported (currently) |
 | address | 20 bytes | 32 bytes |
 | hash function (signatures & wallet) | Keccak-256 | Blake2b |
-| signature function | ECDSA – curve secp256k1 | ECDSA - curve ED25519 |
+| signature function | ECDSA – curve secp256k1 | EdDSA - curve ED25519 |
 | compilers | Solidity, LLL, Serpent | Solidity |
