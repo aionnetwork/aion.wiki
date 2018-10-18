@@ -4,6 +4,13 @@ New code should follow the [Google Java Style Guide](https://google.github.io/st
 
 You can also use the Google program that reformats Java code form [google-java-format](https://github.com/google/google-java-format).
 
+### Setting up the IntelliJ google-java-format plugin
+
+1. Open the settings window `File -> Settings...` and navigate to the `Plugins` tab.
+2. Click the `Browse repositories...` button at the bottom of the page.
+3. Search for `google-java-format` and click the `Install` button then restart IntelliJ.
+4. Open the plugin settings window `File -> Settings... -> Other Settings -> google-java-format Settings`. Select the AOSP code style and check the `Enable google-java-format` radio button.
+
 ## License
 
 New files must have a license as described on the [license page](https://github.com/aionnetwork/aion/wiki/Aion-License-Header).
