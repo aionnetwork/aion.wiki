@@ -11,6 +11,8 @@ You can also use the Google program that reformats Java code form [google-java-f
 3. Search for `google-java-format` and click the `Install` button then restart IntelliJ.
 4. Open the plugin settings window `File -> Settings... -> Other Settings -> google-java-format Settings`. Select the AOSP code style and check the `Enable google-java-format` radio button.
 
+The import order is not handled by this plugin. To fix the import order, download the [IntelliJ Java Google Style file](https://github.com/aionnetwork/aion/blob/master/IdeEnv/google-style.xml) and import it into `File -> Settings... -> Editor -> Code Style -> Java`.
+
 ## License
 
 New files must have a license as described on the [license page](https://github.com/aionnetwork/aion/wiki/Aion-License-Header).
