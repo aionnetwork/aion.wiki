@@ -27,7 +27,8 @@ Usage: ./aion.sh [options] [arguments]
 
   -v                                  show version
 ```
-### Multi-Arguments CLI
+### Multi-Arguments CLI 
+**Currently available only for the `master-pre-merge` branch. Read [this](https://github.com/aionnetwork/aion/pull/650#discussion_r221070954) for details on behavior.**
 
 **[1] Specifying datadir (-d) && network (-n)**
 ```
