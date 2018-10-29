@@ -21,7 +21,7 @@ New files must have a license as described on the [license page](https://github.
 
 Pull requests must be made to the `master-pre-merge` branch. 
 
-Before you make a pull request please `rebase` your changes on that branch (or less preferable, use `merge` if rebase is difficult) and **make sure all the existing test pass**.
+Before you make a pull request please `rebase` your changes on that branch (or less preferable, use `merge` if rebase is difficult) and **make sure all the existing tests pass**.
 
 ## Build system
 
