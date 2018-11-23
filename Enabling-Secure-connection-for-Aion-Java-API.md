@@ -10,7 +10,7 @@ AION Java API v0.1.13 or later version
 ```
 
 ## Configuration
-To turn on the java API service with secure connection. The first step is going to the ${network folder}/config/config.xml, find the settings inside the api catgory. There is a string "<java active="true", the default is "false". Threrefore set it to "true". For the secure-connect, the default is "true".  
+To turn on the Java API service with a secure connection. The first step is going to the ${network folder}/config/config.xml, find the settings inside the API category. There is a string "<java active="true", the default is "false". Therefore set it to "true". For the secure-connect, the default is "true".  
 
 ```
         <api>
