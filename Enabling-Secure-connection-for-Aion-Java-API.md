@@ -5,8 +5,8 @@ Please refer to steps below.
 
 ## Requirements
 ```
-AION Kernel
-AION Java API
+AION Kernel v0.3.2 or later version
+AION Java API v0.1.13 or later version
 ```
 
 ## Configuration
