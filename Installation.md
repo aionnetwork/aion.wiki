@@ -23,6 +23,15 @@ Open a terminal and navigate to the aion directory using `cd aion`. Then start t
 ./aion.sh
 ```
 
+If you want to connect to the testnet or your own private network, you should do
+```
+./aion.sh -n mastery
+```
+or custom for your private network
+```
+./aion.sh -n custom
+```
+
 When the kernel starts up, you should see it trying to sync with the network and importing blocks. 
 
 **Optional:** To check which peers you are connected to, open another terminal and run the command below:
@@ -35,7 +44,7 @@ Please check the [owner's manual wiki](https://github.com/aionnetwork/aion/wiki/
 
 ## 3. Configure your Kernel
 
-The current kernel configuration can be found inside `aion/config/config.xml`.
+The current kernel configuration can be found inside `aion/[network name]/config/config.xml`.
 This file is read only once when the kernel is started. Any updates made in the `config.xml` file while the kernel is running will not take effect until you stop the kernel (`Ctrl+C`) and restart it (`./aion.sh`).
 
 The following are some frequent use cases when the configurations should be modified. Peruse the [wiki](https://github.com/aionnetwork/aion/wiki) for other configuration settings.
@@ -45,7 +54,7 @@ The following are some frequent use cases when the configurations should be modi
 To receive tokens for mining blocks, you first need to create an account using:
     
 ```
-./aion.sh -a create
+./aion.sh -a create -n [network name]
 ```
 
 The [mining wiki](https://github.com/aionnetwork/aion/wiki/Internal-Miner) illustrates how to set this account to be able to receive tokens for mining.
@@ -81,7 +90,7 @@ After running the kernel once, your configuration file will be updated with a pe
 ```
 
 If instead of a permanent id your configuration has an id placeholder, you only need to start the kernel to be assigned a permanent id. You can share this id with peers that want to add your node to their configuration file.
-During kernel run time your peer list will expand to include other active nodes. 
+During kernel runtime your peer list will expand to include other active nodes. 
 
 To view your active peers in the kernel output enable the following: (not exist after v0.2.8, this has been migrated into log system P2P module DEBUG level.)
 
