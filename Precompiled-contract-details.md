@@ -2,7 +2,7 @@
 ### Blake2bHash - [AIP006](https://github.com/aionnetwork/AIP/issues/8)
 Allow the user to have blake2bhash inside the solidity contract
 ```
-    function blake2b(...) public returns (bytes32);
+    function blake2b256(...) public returns (bytes32);
 
 ```
 
