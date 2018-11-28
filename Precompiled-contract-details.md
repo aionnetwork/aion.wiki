@@ -1,4 +1,4 @@
-## Kernel Support version: v0.3.2 or later 
+## Kernel Support version: v0.3.2 or later version
 ### Blake2bHash - [AIP006](https://github.com/aionnetwork/AIP/issues/8)
 Allow the user to have blake2bhash inside the solidity contract
 ```
