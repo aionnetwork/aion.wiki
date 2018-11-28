@@ -27,6 +27,7 @@
 - [Reverting to Previous Blocks](https://github.com/aionnetwork/aion/wiki/Reverting-to-Previous-Blocks)
 - [Application Development](https://github.com/aionnetwork/aion/wiki/Application-Development-On-Aion)
 - [Enabling-HTTPS-for-JSONRPC](https://github.com/aionnetwork/aion/wiki/Enabling-HTTPS-(TLS-SSL)-connection-for-AionWeb3-JSONRPC-calls) 
+- [Enabling Secure connection for Aion Java API]()
 
 **Modules**
 - [Aion FastVM](https://github.com/aionnetwork/aion_fastvm)
@@ -34,4 +35,4 @@
 - [Aion Interchain](https://github.com/aionnetwork/aion_interchain)
 - [Aion Java API](https://github.com/aionnetwork/aion_api)
 - [Aion Compatible Web3](https://github.com/aionnetwork/aion_web3)
-- [Aion P2p Specifications](https://github.com/aionnetwork/aion/wiki/Aion-P2p-Specifications)
+- [Aion P2p Specifications](https://github.com/aionnetwork/aion/wiki/Enabling-Secure-connection-for-Aion-Java-API)
