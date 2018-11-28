@@ -21,6 +21,7 @@
 - [Aion License Header](https://github.com/aionnetwork/aion/wiki/Aion-License-Header)
 - [Migrating from Ethereum](https://github.com/aionnetwork/aion/wiki/Migrating-from-Ethereum)
 - [Migrating guide from Conquest to Mastery](https://github.com/aionnetwork/aion/wiki/Testnet-migration-guide-Q2-(Conquest)--to--Q3-(Mastery))
+- [Precompiled contract details](https://github.com/aionnetwork/aion/wiki/Precompiled-contract-details)
 
 **Tutorials**
 - [Importing Accounts](https://github.com/aionnetwork/aion/wiki/Importing-Accounts)
