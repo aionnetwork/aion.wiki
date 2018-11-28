@@ -77,5 +77,4 @@ make sure your Ubuntu is 16.04 release (if you want to build on top of the lates
 Please check the section **Aion Installation** in the [aion/README.md](https://github.com/aionnetwork/aion/blob/master/README.md)
 
 ### For Developers
-There is a wiki about the code convention. Please follow the rules if you want to contribute your implmentation.
-Thanks
+There is a wiki about the [code convention](https://github.com/aionnetwork/aion/wiki/Aion-Code-Conventions). Please follow the rules when you do pull requests to this repo. Thanks
