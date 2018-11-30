@@ -25,10 +25,11 @@
 
 **Tutorials**
 - [Importing Accounts](https://github.com/aionnetwork/aion/wiki/Importing-Accounts)
+- [Kernel Deployment Examples](https://github.com/aionnetwork/aion/wiki/Kernel-Deployment-Examples)
 - [Reverting to Previous Blocks](https://github.com/aionnetwork/aion/wiki/Reverting-to-Previous-Blocks)
 - [Application Development](https://github.com/aionnetwork/aion/wiki/Application-Development-On-Aion)
 - [Enabling-HTTPS-for-JSONRPC](https://github.com/aionnetwork/aion/wiki/Enabling-HTTPS-(TLS-SSL)-connection-for-AionWeb3-JSONRPC-calls) 
-- [Enabling Secure connection for Aion Java API]()
+- [Enabling Secure connection for Aion Java API](https://github.com/aionnetwork/aion/wiki/Enabling-Secure-connection-for-Aion-Java-API)
 
 **Modules**
 - [Aion FastVM](https://github.com/aionnetwork/aion_fastvm)
