@@ -1,3 +1,6 @@
+License headers are no longer required after [reLicense from GPLv3 to MIT](https://github.com/aionnetwork/aion/pull/750).
+
+<!--
 This page is written for developers to ensure consistency in the use of the license header throughout the code base.
 
 #### 1. Classes belonging to the initial code base will have the license below:
@@ -68,3 +71,4 @@ This page is written for developers to ensure consistency in the use of the lice
 ```
 
 #### 3. If you are not affiliated with the Aion foundation, please use the header above substituting _Aion foundation_ in the contributes section with your affiliation.
+-->
