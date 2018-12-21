@@ -18,7 +18,7 @@ The import order is not handled by this plugin. To fix the import order, downloa
 In your local project open or edit the `.git/hooks/pre-commit`.
 Replace its contents with the following code, while updating the jar reference `/path/to/google-java-format-*-all-deps.jar` with your local path to the formatting jar:
 
-```
+```bash
 #!/bin/sh
 
 # Iterate over java files whose commit is: add, copy, modify, rename.
