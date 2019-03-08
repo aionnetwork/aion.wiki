@@ -6,7 +6,7 @@
 - [Initial Codebase Contributers](https://github.com/aionnetwork/aion/wiki/Contributors)
 
 **Kernel Configuration**
-- [Build your Aion network](https://github.com/aionnetwork/aion/wiki/Build-your-Aion-network)
+- [Build Aion kernel from source](https://github.com/aionnetwork/aion/wiki/Build-Aion-kernel-from-source)
 - [Installation & Configuration](https://github.com/aionnetwork/aion/wiki/Installation)
 - [Command Line Interface](https://github.com/aionnetwork/aion/wiki/Command-Line-Interface)
 - [Graphical Interface](https://github.com/aionnetwork/aion/wiki/Graphical-Interface)
