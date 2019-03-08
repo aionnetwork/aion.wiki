@@ -5,7 +5,8 @@
 * [Apache Ant 1.10](http://ant.apache.org/bindownload.cgi)
 * 8GB RAM
 * CPU need to support SSE4.2
-### How to build
+
+### Build to native binary
 
 1. install pre-required package
 ``` 
@@ -63,15 +64,22 @@ aion-v<KERNEL VERSION>.<GIT REVISION>-<BUILD DATE>.tar.bz2
 ```
 eg. aion-v0.1.12.2c5119a-2018-02-28.tar.bz2
 
-7. pack to a docker image
-```
-./gradlew packDocker
-```
-
 #### Build the fastVM and the solidity compiler native library from source code
 If you want to build the project all from the source code. In step 4 of the How to build, you can use **ant full_build** to build all from source (It will take a while). 
 make sure your Ubuntu is 16.04 release (if you want to build on top of the latest Ubuntu release, will require you to change the dependency of the build script in the aion_fastvm/script folder, the last Ubuntu release doesn't have the libboost1.58 package)
 
+### Build Docker image
+
+The build scripts can also produce a Docker image.
+
+In addition to the per-requisites listed above, building the Docker image will also require you to have the following installed:
+
+- Docker 18+ 
+- Python 2.x
+
+To build the Docker image, run the following from the `aion` directory: `./gradlew packDocker`
+
+For more information about running Aion in Docker, see: https://docs.aion.network/v1.1/docs/docker-images
 
 ### Execute your Aion network
 Please check the section **Aion Installation** in the [aion/README.md](https://github.com/aionnetwork/aion/blob/master/README.md)
