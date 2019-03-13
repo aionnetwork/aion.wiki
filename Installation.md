@@ -136,3 +136,42 @@ To control the directory where the logs are stored to disk, you can change the `
     <TXPOOL>INFO</TXPOOL>
 </log>
 ```
+## 4 Config migration
+### 4.1 v0.3.2 to v0.3.3
+There is no huge config settings change compare with 0.3.2. only 2 extra settings for 0.3.3. For the database compact settings, it does not matter unless you want to enable it. Therefore if your config does not have the new settings, it is totally fine. The other settings and the file structure is the same as 0.3.2.
+
+You can just use 0.3.2 config with new seed node added/deleted.
+Or migrate your current settings to the 0.3.3 default config settings. 
+
+Mainnet seed nodes settings:
+```xml
+<nodes>
+    <node>p2p://c33d2207-729a-4584-86f1-e19ab97cf9ce@51.144.42.220:30303</node>
+    <node>p2p://c33d302f-216b-47d4-ac44-5d8181b56e7e@52.231.187.227:30303</node>
+    <node>p2p://c33d4c07-6a29-4ca6-8b06-b2781ba7f9bf@191.232.164.119:30303</node>
+    <node>p2p://741b979e-6a06-493a-a1f2-693cafd37083@66.207.217.190:30303</node>
+    <node>p2p://c39d0a10-20d8-49d9-97d6-284f88da5c25@13.92.157.19:30303</node>
+    <node>p2p://c38d2a32-20d8-49d9-97d6-284f88da5c83@40.78.84.78:30303</node>
+    <node>p2p://c37d6b45-20d8-49d9-97d6-284f88da5c51@104.40.182.54:30303</node>
+</nodes>
+```
+Mastery seed nodes settings:
+```xml
+<nodes>
+    <node>p2p://a30d1000-8c7e-496c-9c4e-c89318280274@168.62.170.146:30303</node>
+    <node>p2p://a30d2000-729a-4584-86f1-e19ab97cf9ce@23.96.22.19:30303</node>
+    <node>p2p://a30d4000-729a-4584-86f1-e19ab97cf9cq@13.90.81.122:30303</node>
+    <node>p2p://a30d5000-8c7e-496c-9c4e-c89318280275@104.42.186.213:30303</node>
+</nodes>
+
+```
+Database compact settings:
+```xml
+<sync>
+    ...
+    <!--Trigger compact when IO time is slow. slow-import and frequency values are in milliseconds-->
+    <compact enabled="false" slow-import="1000" frequency="600000"></compact>
+</sync>
+
+```
+
