@@ -136,8 +136,8 @@ To control the directory where the logs are stored to disk, you can change the `
     <TXPOOL>INFO</TXPOOL>
 </log>
 ```
-## 4 Config migration
-### 4.1 v0.3.2 to v0.3.3
+## 4 Config Settings Migration
+### 4.1 Migrating from v0.3.2 to v0.3.3
 There is no huge config settings change compare with 0.3.2. only 2 extra settings for 0.3.3. For the database compact settings, it does not matter unless you want to enable it. Therefore if your config does not have the new settings, it is totally fine. The other settings and the file structure is the same as 0.3.2.
 
 You can just use 0.3.2 config with new seed node added/deleted.
