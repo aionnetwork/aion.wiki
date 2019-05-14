@@ -91,6 +91,6 @@ There is a wiki about the [code convention](https://github.com/aionnetwork/aion/
 If you want to test your dev AVM with the Aion Java kernel, copy the AVM libraries to the Aion kernel lib folder 
 after finished your build in the AVM repo
 ```
-(in your AVM repo) ant; ant test
-cp [your AVM repo]/build/main/org-aion-avm-*(except org-aion-avm-tooling.jar)   [your kernel repo]/lib 
+$[your AVM repo PATH] ant; ant test
+cp [your AVM repo PATH]/build/main/org-aion-avm-*(except org-aion-avm-tooling.jar)   [your kernel repo]/lib 
 ```
