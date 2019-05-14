@@ -86,3 +86,11 @@ Please check the section **Aion Installation** in the [aion/README.md](https://g
 
 ### For Developers
 There is a wiki about the [code convention](https://github.com/aionnetwork/aion/wiki/Aion-Code-Conventions). Please follow the rules when you do pull requests to this repo. Thanks
+
+### Test with your local AVM
+If you want to test your dev AVM with the Aion Java kernel, copy the AVM libraries to the Aion kernel lib folder 
+after finished your build in the AVM repo
+```
+(in your AVM repo) ant; ant test
+cp [your AVM repo]/build/main/org-aion-avm-*(except org-aion-avm-tooling.jar)   [your kernel repo]/lib 
+```
