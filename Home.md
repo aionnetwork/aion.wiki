@@ -16,19 +16,22 @@ The Aion implementation is distributed across multiple modules to allow for code
 
 ## Modules
 
-The Aion Core is jdk9 module based implementation:
+The Aion Core is jdk11 module based implementation:
 * The [**modMcf**] generic multi-chain framework as fundamental blockchain building blocks.
 * The [**modAion modAionImpl**] aion core interface and aion zero implementation (POW) .
-* The [**modAionBase**] aion core common library.
+* The [**modUtil**] aion core common library.
 * The [**modApiServer**] aion core api daemon for aion binary api protocol and web3 protocol client.
 * The [**modBoot**] the boostrap lib for aion core.
 * The [**modCrypto**] the crypto library, include blake2b, sha, edcsa, ed25519 etc.
-* The [**modDbImpl**] blockchain key value database implementation, support level db and h2.
+* The [**modDbImpl**] blockchain key value database implementation, support levelDb, h2 and mongoDb.
 * The [**modEvtMgr modEvtMgrImpl**] event support framework for blockchain kernel.
 * The [**modP2p modP2pImpl**] peer to peer library support aion wire protocol.
 * The [**modTxpool modTxpoolImpl**] blockchain transaction pool interface and implementation.
 * The [**modRlp**] RLP implemention , which is serialization solution for aion core..
 * The [**modLogger**] logger module.
+* The [**modPrecompile**] precompile contract module.
+* The [**modVM**] contract VM module for interacting with FastVM, AVM and precompiled module. 
+* The [**vm-api**] aion core common api module for interacting with AVM or other modules.
 
 
 
