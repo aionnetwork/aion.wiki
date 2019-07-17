@@ -1,3 +1,4 @@
+<!-- 
 ## Code Style
 
 New code should follow the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) as provided in the file [google-style.xml](https://github.com/aionnetwork/aion/blob/master/IdeEnv/google-style.xml). 
@@ -34,7 +35,6 @@ do
 done
 ```
 
-<!--
 ## License
 
 New files must have a license as described on the [license page](https://github.com/aionnetwork/aion/wiki/Aion-License-Header).
