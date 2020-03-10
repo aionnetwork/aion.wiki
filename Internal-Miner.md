@@ -1,6 +1,6 @@
 ## Internal Mining Guide
 
-Internal mining is configured by modifying the `config.xml` file located within `[aion_folder]/config`.
+Internal mining is configured by modifying the `config.xml` file located within `[oan folder]/[network folder]/config`.
 An example configuration enabling internal mining is shown below:
 
 ```xml
