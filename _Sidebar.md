@@ -17,9 +17,9 @@
 - [JSON-RPC API Docs](https://github.com/aionnetwork/aion/wiki/JSON-RPC-API-Docs)
 
 **For Developers**
+- [How to load/debug project to IntelliJ IDEA](https://github.com/aionnetwork/aion/wiki/How-to-load-the-aion-project-and-debug-the-kernel-on-IntelliJ-IDEA)
 - [Aion Code Conventions](https://github.com/aionnetwork/aion/wiki/Aion-Code-Conventions)
 - [Migrating from Ethereum](https://github.com/aionnetwork/aion/wiki/Migrating-from-Ethereum)
-- [Migrating guide from Conquest to Mastery](https://github.com/aionnetwork/aion/wiki/Testnet-migration-guide-Q2-(Conquest)--to--Q3-(Mastery))
 - [Precompiled contract details](https://github.com/aionnetwork/aion/wiki/Precompiled-contract-details)
 
 **Tutorials**
