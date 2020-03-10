@@ -17,6 +17,11 @@ After installed the IntelliJ IDEA and download the aion repo from the github([Se
 
 ### Debugging the Java kernel with remote node on IDE
 Before debugging the remote node, you need to run a Java node with the remote debugging enabled.
-* 
+* Find your remote Java node executing folder, use editor to open the **aion.sh** file
+* Add debug option after line 56 and then save the file
+> JAVA_OPTS+=" -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
+* Execute the remote node using
+>  LD_LIBRARY_PATH=$JAVA_HOME/lib ./aion.sh -n \<network name\>
 * Setup the break-point you want to debug the aion kernel
-*
+* Click **Run** tag on the IDE -> Select **Attach to Process...** -> Click the remote running aion proccess
+You should be able to debug the aion kernel
