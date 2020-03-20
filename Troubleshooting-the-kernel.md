@@ -30,6 +30,6 @@ Usually you can see the block import log through the terminal. If you see the ke
 
 However, if you still don't know the issue by searching the log, you might need to dig more details. **__dump the JVM information__** before reboot the kernel by the following steps:
 * In the system terminal, use **top** or **htop** to identify the kernel process ID ~ **PID**
-* Observe the process status by **top -p \<pid\> -H**, You can see the process memory usage, CPU usage in each process thread. If you see a thread occupy the heavy CPU resources in a period of time, it usually means the issue happens in that thread.
-* Use`jmap -dump:live,file=\<file-path\> \<pid\>` To dump the JVM core information, then you can analyse the dump file through the JVM dump file tooling.
+* Observe the process status by **top -p <pid> -H**, You can see the process memory usage, CPU usage in each process thread. If you see a thread occupy the heavy CPU resources in a period of time, it usually means the issue happens in that thread.
+* Use`jmap -dump:live,file=<file-path> <pid>` To dump the JVM core information, then you can analyse the dump file through the JVM dump file tooling.
 * After gathered the dump information, backup the kernel log, and then try to reboot the node.
