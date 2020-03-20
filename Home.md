@@ -18,22 +18,20 @@ The Aion implementation is distributed across multiple modules to allow for code
 
 The Aion Core is jdk11 module based implementation:
 * The [**modMcf**] generic multi-chain framework as fundamental blockchain building blocks.
-* The [**modAion modAionImpl**] aion core interface and aion zero implementation (POW) .
+* The [**modAionImpl**] aion core unity protocol implementation.
 * The [**modUtil**] aion core common library.
 * The [**modApiServer**] aion core api daemon for aion binary api protocol and web3 protocol client.
 * The [**modBoot**] the boostrap lib for aion core.
 * The [**modCrypto**] the crypto library, include blake2b, sha, edcsa, ed25519 etc.
-* The [**modDbImpl**] blockchain key value database implementation, support levelDb, h2 and mongoDb.
+* The [**modDbImpl**] blockchain key value database implementation, support levelDb, rocksdb, h2 and mongoDb.
 * The [**modEvtMgr modEvtMgrImpl**] event support framework for blockchain kernel.
 * The [**modP2p modP2pImpl**] peer to peer library support aion wire protocol.
-* The [**modTxpool modTxpoolImpl**] blockchain transaction pool interface and implementation.
+* The [**modTxpool**] blockchain transaction pool interface and implementation.
 * The [**modRlp**] RLP implemention , which is serialization solution for aion core..
 * The [**modLogger**] logger module.
 * The [**modPrecompile**] precompile contract module.
-* The [**modVM**] contract VM module for interacting with FastVM, AVM and precompiled module. 
-* The [**vm-api**] aion core common api module for interacting with AVM or other modules.
-
-
+* The [**modBase**] The blockchain base components use in the other aion modules
+* The [**modAvmStub modAvmVersion1 modAvmversion2**] The AVM bridge modules for linking the AVM libraries. 
 
 ## Resources
 
@@ -45,4 +43,3 @@ This wiki also contains documentation on:
 * [Internal Miner](https://github.com/aionnetwork/aion/wiki/Internal-Miner) - enabling and disabling the internal miner and collecting AION
 * [Command Line Interface](https://github.com/aionnetwork/aion/wiki/Command-Line-Interface) - using the command line options to interact with the network
 * [Build you Aion network](https://github.com/aionnetwork/aion/wiki/Build-your-Aion-network) - the guide for build your Aion network step by step.
-* [Previous Versions](https://github.com/aionnetwork/aion/wiki/Previous-Versions) - guide for using aion-v0.1.8 or if you want a permanent id to be used by peers.
