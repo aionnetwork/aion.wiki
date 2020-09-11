@@ -22,6 +22,8 @@
 - [Migrating from Ethereum](https://github.com/aionnetwork/aion/wiki/Migrating-from-Ethereum)
 - [Precompiled contract details](https://github.com/aionnetwork/aion/wiki/Precompiled-contract-details)
 - [Troubleshooting the kernel](https://github.com/aionnetwork/aion/wiki/Troubleshooting-the-kernel)
+- [Aion P2p Specifications](https://github.com/aionnetwork/aion/wiki/Aion-P2p-Specifications)
+- [Aion transaction Specifications](https://github.com/aionnetwork/aion/wiki/Aion-transaction-Specifications)
 
 **Tutorials**
 - [Importing Accounts](https://github.com/aionnetwork/aion/wiki/Importing-Accounts)
@@ -37,4 +39,3 @@
 - [Aion Interchain](https://github.com/aionnetwork/aion_interchain)
 - [Aion Java API](https://github.com/aionnetwork/aion_api)
 - [Aion Compatible Web3](https://github.com/aionnetwork/aion_web3)
-- [Aion P2p Specifications](https://github.com/aionnetwork/aion/wiki/Aion-P2p-Specifications)
