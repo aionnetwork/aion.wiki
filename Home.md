@@ -16,7 +16,6 @@ The Aion implementation is distributed across multiple modules to allow for code
 ## Modules
 
 The Aion Core is jdk11 module based implementation:
-* The [**modMcf**] generic multi-chain framework as fundamental blockchain building blocks.
 * The [**modAionImpl**] aion core unity protocol implementation.
 * The [**modUtil**] aion core common library.
 * The [**modApiServer**] aion core api daemon for aion binary api protocol and web3 protocol client.
