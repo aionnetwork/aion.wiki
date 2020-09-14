@@ -24,6 +24,7 @@
 - [Troubleshooting the kernel](https://github.com/aionnetwork/aion/wiki/Troubleshooting-the-kernel)
 - [Aion P2p Specifications](https://github.com/aionnetwork/aion/wiki/Aion-P2p-Specifications)
 - [Aion transaction Specifications](https://github.com/aionnetwork/aion/wiki/Aion-transaction-Specifications)
+- [Aion pending state and the transaction pool](https://github.com/aionnetwork/aion/wiki/Aion-pending-state-and-the-transaction-pool)
 
 **Tutorials**
 - [Importing Accounts](https://github.com/aionnetwork/aion/wiki/Importing-Accounts)
