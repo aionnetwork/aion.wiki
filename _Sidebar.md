@@ -37,6 +37,5 @@
 **Modules**
 - [Aion FastVM](https://github.com/aionnetwork/aion_fastvm)
 - [Aion Miner](https://github.com/aionnetwork/aion_miner)
-- [Aion Interchain](https://github.com/aionnetwork/aion_interchain)
 - [Aion Java API](https://github.com/aionnetwork/aion_api)
 - [Aion Compatible Web3](https://github.com/aionnetwork/aion_web3)
