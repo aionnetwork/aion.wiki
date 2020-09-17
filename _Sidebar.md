@@ -39,3 +39,4 @@
 - [Aion Miner](https://github.com/aionnetwork/aion_miner)
 - [Aion Java API](https://github.com/aionnetwork/aion_api)
 - [Aion Compatible Web3](https://github.com/aionnetwork/aion_web3)
+- [Aion Event Manager](https://github.com/aionnetwork/aion/wiki/The-architecture-of-Event-Manager)
