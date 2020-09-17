@@ -29,7 +29,7 @@ The Aion Core is jdk11 module based implementation:
 * The [**modLogger**] logger module.
 * The [**modPrecompile**] precompile contract module.[Ref link](https://github.com/aionnetwork/aion/wiki/Precompiled-contract-details)
 * The [**modBase**] The blockchain base components use in the other aion modules
-* The [**modAvmStub modAvmVersion1 modAvmversion2**] The AVM bridge modules for linking the AVM libraries. 
+* The [**modAvmStub modAvmVersion1 modAvmversion2**] The AVM bridge modules for linking the [AVM](https://github.com/aionnetwork/AVM) libraries. 
 
 ## Resources
 
