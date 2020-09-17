@@ -22,7 +22,7 @@ The Aion Core is jdk11 module based implementation:
 * The [**modBoot**] the boostrap lib for aion core.
 * The [**modCrypto**] the crypto library, include blake2b, sha, edcsa, ed25519 etc.
 * The [**modDbImpl**] blockchain key value database implementation, support levelDb, rocksdb, h2 and mongoDb.
-* The [**modEvtMgr modEvtMgrImpl**] event support framework for blockchain kernel.
+* The [**modEvtMgr modEvtMgrImpl**] event support framework for blockchain kernel.[Ref link](https://github.com/aionnetwork/aion/wiki/The-architecture-of-Event-Manager)
 * The [**modP2p modP2pImpl**] peer to peer library support aion wire protocol.[Ref link](https://github.com/aionnetwork/aion/wiki/Aion-P2p-Specifications)
 * The [**modTxpool**] blockchain transaction pool interface and implementation.[Ref link](https://github.com/aionnetwork/aion/wiki/Aion-pending-state-and-the-transaction-pool)
 * The [**modRlp**] RLP implemention , which is serialization solution for aion core..
