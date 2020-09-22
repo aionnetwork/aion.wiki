@@ -11,6 +11,18 @@ The Aion implementation is distributed across multiple modules to allow for code
 * The [**Aion Compatible Web3 Api**](https://github.com/aionnetwork/aion_web3) repository provides a Web3 application programming interface for interacting with the Aion blockchain.
 * The [**Aion Java Api**](https://github.com/aionnetwork/aion_api) repository provides a java programming interface for interacting with the Aion blockchain.
 
+## Aion Core Repository Structure
+* **.git***** The github repository settings.
+* **mod*****  The modular source code of the aion blockchain.
+* **3rdParty**  The 3rd party libraries source code for building the aion module dependent libraries.
+* **DockerAutomation** The settings of the Aion kernel docker image.
+* **IdeEnv,eclipse** The settings of the IDEs.
+* **blockade** The local network setup testing suite.
+* **gradle*** The gradle relate settings and executing files.
+* **libs** The dependent libraries of the Aion kernel including pre-built 3rd party libraries, AVM/FastVM libraries, and other supported module libraries.
+* **native** The native c/c++ dependent libraries of the Aion kernel.
+* **Jenkinsfile** The CI settings.
+* **aion.sh** The Aion kernel launch script. 
 
 
 ## Modules
