@@ -22,8 +22,10 @@ The Aion implementation is distributed across multiple modules to allow for code
 * **libs** The dependent libraries of the Aion kernel including pre-built 3rd party libraries, AVM/FastVM libraries, and other supported module libraries.
 * **native** The native c/c++ dependent libraries of the Aion kernel.
 * **Jenkinsfile** The CI settings.
-* **aion.sh** The Aion kernel launch script. 
-
+* **aion.sh** The Aion kernel launch script.
+* **script** The scripts for building/packing the Aion kernel.
+* **tooling** The tooling for setup the Aion custom network and the staking block signer. 
+* **networks** The default network setting of the Aion kernel including the genesis block, protocol settings and the kernel configs. 
 
 ## Modules
 
