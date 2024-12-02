@@ -15,14 +15,16 @@ It is also used by [developers](https://developer.theoan.com/) to write publicly
 
 [More about Aion](https://aion.theoan.com/)
 
-**Wallets**
+## [Wallets](https://github.com/aionnetwork/aion/wiki/Wallets)
 * [Aion Desktop Wallet](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
 * [Makki Mobile Wallet](https://docs-aion.theoan.com/docs/makki)
 * [Ledger Hardware Wallet](https://docs-aion.theoan.com/docs/ledger-hardware-wallet)
 * [My Aion Wallet](https://docs-aion.theoan.com/docs/my-aion-wallet)
 * [Dashboard (Explorer)](https://docs-aion.theoan.com/docs/dashboard-explorer)
 
- **Staking**
+
+## [Staking](https://github.com/aionnetwork/aion/wiki/Staking)
+
 * [Delegating and earning](https://docs-aion.theoan.com/docs/staking-and-earning)
 * [Auto-delegation](https://docs-aion.theoan.com/docs/auto-delegation)
 * [Transfer](https://docs-aion.theoan.com/docs/stake-transfer)
