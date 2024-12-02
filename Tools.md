@@ -16,8 +16,8 @@ It is also used by [developers](https://developer.theoan.com/) to write publicly
 [More about Aion](https://aion.theoan.com/)
 
 ## [Wallets](https://github.com/aionnetwork/aion/wiki/Wallets)
-* [Aion Desktop Wallet](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
-* [Makki Mobile Wallet](https://docs-aion.theoan.com/docs/makki)
+* [Aion Desktop Wallet (Deprecated)](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
+* [Makki Mobile Wallet (Deprecated)](https://docs-aion.theoan.com/docs/makki)
 * [Ledger Hardware Wallet](https://docs-aion.theoan.com/docs/ledger-hardware-wallet)
 * [My Aion Wallet](https://docs-aion.theoan.com/docs/my-aion-wallet)
 * [Dashboard (Explorer)](https://docs-aion.theoan.com/docs/dashboard-explorer)
