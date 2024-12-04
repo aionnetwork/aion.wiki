@@ -1,4 +1,3 @@
-# Ledger Hardware Wallet
 
 The Ledger Nano S is a hardware wallet that connects to your computer through USB. It functions as a more secure way to store your private keys for AION accounts, and supports various other cryptocurrencies as well. An individual accessing a Ledger hardware wallet would need to have both the physical device and PIN code to access their crypto assets, and each transaction will need to be confirmed through the hardware wallet in order to be processed.
 
