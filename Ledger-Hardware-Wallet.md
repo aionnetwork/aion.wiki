@@ -77,7 +77,7 @@ Navigate to the "Receive" tab of the desktop where you will find your public acc
 > If you are having issues with connecting your Ledger device with the Aion Desktop Wallet, feel free to reach out to us!
 > * [Aion Forum](https://forum.aion.network/)
 > * [Reddit](https://www.reddit.com/r/AionNetwork/)
-> * Email <a href="/cdn-cgi/l/email-protection#bac9cfcacad5c8cefadbd3d5d494d4dfcecdd5c8d1"><span class="__cf_email__" data-cfemail="90e3e5e0e0ffe2e4d0f1f9fffebefef5e4e7ffe2fb">[email&#160;protected]</span></a>
+> * Email [support@aion.network](mailto:support@aion.network)
 
 # Troubleshooting
 
