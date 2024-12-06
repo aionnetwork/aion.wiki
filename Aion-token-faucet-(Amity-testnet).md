@@ -1,4 +1,3 @@
-# Aion token faucet (Amity testnet)
 
 **What it is:**
 
