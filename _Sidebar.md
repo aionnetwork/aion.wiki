@@ -40,3 +40,10 @@
 - [Aion Java API](https://github.com/aionnetwork/aion_api)
 - [Aion Compatible Web3](https://github.com/aionnetwork/aion_web3)
 - [Aion Event Manager](https://github.com/aionnetwork/aion/wiki/The-architecture-of-Event-Manager)
+
+**Tools**
+- [Home](https://github.com/aionnetwork/aion/wiki/Tools)
+- [Wallets](https://github.com/aionnetwork/aion/wiki/Wallets)
+- [Dashboard (Explorer)](https://github.com/aionnetwork/aion/wiki/Dashboard-(Explorer))
+- [Staking](https://github.com/aionnetwork/aion/wiki/Staking)
+- [Aion token faucet (Amity testnet)](https://github.com/aionnetwork/aion/wiki/Aion-token-faucet-(Amity-testnet))
