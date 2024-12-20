@@ -10,7 +10,7 @@ Trust Wallet is secure, multi-currency, anonymous, and tied to some advance web3
 My Aion is a browser based wallet that supports staking as well as wallet functionality.
 
 ## Offline Wallets
-[Aion Desktop Wallet](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
+[Aion Desktop Wallet](https://github.com/aionnetwork/aion/wiki/Wallets#offline-wallets)
 
 The Aion wallet is a software program that allows users to manage their Aion coin accounts. The wallet facilitates sending and receiving Aion and gives ownership of the balance to the user.
 
