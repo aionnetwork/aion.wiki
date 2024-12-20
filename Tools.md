@@ -5,11 +5,11 @@ Guides and Documentation for Aion holders.
 >
 > On November 19th-20th, 2019 the Unity — Aion Kernel will be upgraded by node operators in a co-ordinated hard fork. As soon as the upgrade is complete, Unity will be live and a new stake-based type of block production will be introduced into Aion.
 
-As a holder, you can earn rewards on your Aion for [staking](https://docs-aion.theoan.com/docs/staking) the network.
+As a holder, you can earn rewards on your Aion for [staking](https://github.com/aionnetwork/aion/wiki/Staking) the network.
 
 Aion is the native asset of the [Open Application Network](https://theoan.com/).
 
-It is rewarded to miners and [stakers](https://docs-aion.theoan.com/docs/staking) for participating in consensus of new blocks on the network.
+It is rewarded to miners and [stakers](https://github.com/aionnetwork/aion/wiki/Staking) for participating in consensus of new blocks on the network.
 
 It is also used by [developers](https://developer.theoan.com/) to write publicly to the network.
 
@@ -17,18 +17,17 @@ It is also used by [developers](https://developer.theoan.com/) to write publicly
 
 ## [Wallets](https://github.com/aionnetwork/aion/wiki/Wallets)
 * [Aion Desktop Wallet (Deprecated)](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
-* [Makki Mobile Wallet (Deprecated)](https://docs-aion.theoan.com/docs/makki)
-* [Ledger Hardware Wallet](https://docs-aion.theoan.com/docs/ledger-hardware-wallet)
-* [My Aion Wallet](https://docs-aion.theoan.com/docs/my-aion-wallet)
-* [Dashboard (Explorer)](https://docs-aion.theoan.com/docs/dashboard-explorer)
+* [Ledger Hardware Wallet](https://www.ledger.com/)
+* [My Aion Wallet](https://github.com/aionnetwork/aion/wiki/My-Aion-Wallet)
+* [Dashboard (Explorer)](https://github.com/aionnetwork/aion/wiki/Dashboard-(Explorer))
 
 
 ## [Staking](https://github.com/aionnetwork/aion/wiki/Staking)
 
-* [Delegating and earning](https://docs-aion.theoan.com/docs/staking-and-earning)
-* [Auto-delegation](https://docs-aion.theoan.com/docs/auto-delegation)
-* [Transfer](https://docs-aion.theoan.com/docs/stake-transfer)
-* [Staking Pools](https://docs-aion.theoan.com/docs/staking-pools)
-* [Keys from other Wallets](https://docs-aion.theoan.com/docs/exporting-your-keys)
-* [Help & FAQs](https://docs-aion.theoan.com/docs/help)
-* [Aion token faucet (Amity testnet). Deprecated](https://docs-aion.theoan.com/docs/testnet-faucet)
+* [Delegating and earning](https://github.com/aionnetwork/aion/wiki/Staking#what-is-delegation)
+* [Auto-delegation](https://github.com/aionnetwork/aion/wiki/Auto%E2%80%90delegation)
+* [Transfer](https://github.com/aionnetwork/aion/wiki/Transfer)
+* [Staking Pools](https://github.com/aionnetwork/aion/wiki/Staking-Pools)
+* [Keys from other Wallets](https://github.com/aionnetwork/aion/wiki/Keys-from-other-Wallets#to-export-key)
+* [Help & FAQs](https://github.com/aionnetwork/aion/wiki/Help-&-FAQs)
+* [Aion token faucet (Amity testnet). Deprecated](https://github.com/aionnetwork/aion/wiki/Aion-token-faucet-(Amity-testnet))
