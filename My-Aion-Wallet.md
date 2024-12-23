@@ -18,7 +18,7 @@ Even when not logged into your wallet, users can use the search bar located at t
 
 ## Staking
 
-Documentation around what staking is and how to stake can be located here: [https://docs-aion.theoan.com/docs/staking](https://docs-aion.theoan.com/docs/staking)
+Documentation around what staking is and how to stake can be located here: [https://github.com/aionnetwork/aion/wiki/Staking](https://github.com/aionnetwork/aion/wiki/Staking)
 
 ![Staking screen](https://aion.theoan.com/aion-readme/fd326a1-Screen_Shot_2020-10-07_at_9.53.05_AM.png)
 
@@ -29,7 +29,7 @@ Documentation around what staking is and how to stake can be located here: [http
 3. The Aion Wallet is mobile-friendly; loading the wallet on your cell phone will automatically adjust the sizing to fit your display.
 4. When using the Aion Wallet on your mobile device, users cannot log in with a Ledger device at this time. Please see [https://support.ledger.com](https://support.ledger.com) for more information.
 5. The button on the far right of the menu in the all-pools screen can be used to expand/hide elements (see image below)
-6. In order to create a new wallet, we recommend using the Aion Desktop Wallet ([https://docs-aion.theoan.com/docs/aion-desktop-wallet](https://docs-aion.theoan.com/docs/aion-desktop-wallet)), this will allow you to create a keystore-based wallet 
+6. In order to create a new wallet, we recommend using the Aion Desktop Wallet ([https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated)](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated))), this will allow you to create a keystore-based wallet 
 
 ![Expand/hide button](https://aion.theoan.com/aion-readme/178223f-untitled.png)
 
@@ -37,4 +37,4 @@ Documentation around what staking is and how to stake can be located here: [http
 
 Check out My Aion Wallet here: [my-aion.theoan.com](http://my-aion.theoan.com)  
 For questions and support, please see the Aion Community telegram channel located: [https://t.me/aion_blockchain](https://t.me/aion_blockchain)  
-Or submit a ticket through our service desk: [https://aionnetwork.atlassian.net/servicedesk/customer/portals](https://aionnetwork.atlassian.net/servicedesk/customer/portals)
+Or submit a ticket through our service desk: [https://helpdesk.theoan.com/](https://helpdesk.theoan.com/)
