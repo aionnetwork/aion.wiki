@@ -12,7 +12,7 @@ The Aion Desktop Wallet is a local application that is stored and ran from your 
 
 ## Upgrading from a Previous Version
 
-If you are upgrading to the latest Aion Desktop Wallet from a previous version, make sure to follow the steps outlined in the [Upgrading the Wallet guide](https://docs-aion.theoan.com/docs/aion-desktop-wallet#section-update-the-wallet).
+If you are upgrading to the latest Aion Desktop Wallet from a previous version, make sure to follow the steps outlined in the [Upgrading the Wallet guide](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated)#update-the-wallet).
 
 ### Linux
 Although it is possible to install the Aion Desktop Wallet on any Linux distribution, Ubuntu is the officially supported distribution.
@@ -144,9 +144,9 @@ Once an account has been created or recovered, you can quickly add further accou
 ### Import an Account
 There are three options to import an existing account:
 
-[Keystore File](https://docs-aion.theoan.com/docs/aion-desktop-wallet#section-keystore-file)
-[Private Key](https://docs-aion.theoan.com/docs/aion-desktop-wallet#section-private-key)
-[Ledger](https://docs-aion.theoan.com/docs/aion-desktop-wallet#section-ledger)
+[Keystore File](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated)#keystore-file)
+[Private Key](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated)#private-key)
+[Ledger](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated)#ledger)
 There is a Remember Me option when importing accounts. Selecting this will display your imported accounts even if you re-launch your wallet. If this option is not selected, you will have to reimport these accounts if you re-launch the Aion Desktop Wallet.
 
 ### Keystore File
@@ -213,7 +213,7 @@ Sending Tokens from One Account to Another
 When you send an Aion transaction using a Ledger, you need to accept the transaction on the Ledger itself.
 
 
-![Accept transaction on Ledger](https://files.readme.io/86174ef-ledger-accept-transaction.png)
+![Accept transaction on Ledger](https://aion.theoan.com/aion-readme/86174ef-ledger-accept-transaction.png)
 Accept transaction on Ledger
 
 ## Handling Errors
