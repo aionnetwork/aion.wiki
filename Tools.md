@@ -16,7 +16,7 @@ It is also used by [developers](https://developer.theoan.com/) to write publicly
 [More about Aion](https://aion.theoan.com/)
 
 ## [Wallets](https://github.com/aionnetwork/aion/wiki/Wallets)
-* [Aion Desktop Wallet (Deprecated)](https://docs-aion.theoan.com/docs/aion-desktop-wallet)
+* [Aion Desktop Wallet (Deprecated)](https://github.com/aionnetwork/aion/wiki/Aion-Desktop-Wallet-(Deprecated))
 * [Ledger Hardware Wallet](https://www.ledger.com/)
 * [My Aion Wallet](https://github.com/aionnetwork/aion/wiki/My-Aion-Wallet)
 * [Dashboard (Explorer)](https://github.com/aionnetwork/aion/wiki/Dashboard-(Explorer))
